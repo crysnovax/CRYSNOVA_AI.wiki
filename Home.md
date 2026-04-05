@@ -32,7 +32,8 @@ Whether you're a beginner or a power user, this bot delivers **enterprise‑grad
 
 ### Quick Install
 
-```bash
+```
+bash
 git clone https://github.com/crysnovax/CRYSNOVA_AI
 cd CRYSNOVA_AI
 npm install
