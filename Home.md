@@ -150,7 +150,8 @@ CRYSNOVA AI uses a dynamic plugin system – just drop a .js file into plugins/ 
 
 Command Template
 
-```javascript
+```
+javascript
 module.exports = {
     name: 'mycommand',
     alias: ['mc', 'mycmd'],
@@ -209,7 +210,8 @@ https://www.koyeb.com/static/images/deploy/button.svg
 
 Manual Update
 
-```bash
+```
+bash
 git pull
 npm install
 npm restart
